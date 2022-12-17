@@ -10,4 +10,4 @@ Musskriterien:
 Wunschkriterien:
 * Korrigieren der Toranzeige plus und minus (Mit Button A & B auf MicroBit)
 * Externer Ein-/Ausschaltknopf für Anlage
-* Soundeffekt bei einem Tor
+* Soundeffekt bei einem Tor mit integriertem Lautsprecher
