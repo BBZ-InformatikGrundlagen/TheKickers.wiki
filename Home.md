@@ -1,6 +1,6 @@
 Welcome to the TheKickers wiki!
 
-> Automatische Tischfussball Toranzeige. Tore werden über eine Lichtschranke erfasst und auf jeder Torseite mit einem Display angezeigt.
+> Automatische Tischkicker Toranzeige. Tore werden über eine Lichtschranke erfasst und auf jeder Torseite mit einem Display angezeigt.
 
 Musskriterien:
 * Tor automatisch erfassen und Hochzählen
