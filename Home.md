@@ -1,9 +1,10 @@
 Welcome to the TheKickers wiki!
 
 > Automatische Tischkicker Toranzeige. Tore werden über eine Lichtschranke erfasst und auf jeder Torseite mit einem Display angezeigt.
+(Falls die bestellten Sensoren nicht funktionieren, wird über die integrierten MicroBit Buttons die Tore gezählt).
 
 Musskriterien:
-* Tor mit Lichtschranke (E-18-D80NK) erfassen und Hochzählen
+* Tor mit Lichtschranke/Sensor (E-18-D80NK) erfassen und Hochzählen
 * Toranzeige auf Display
 * Resetieren der Anzeige über einen Taster
 
