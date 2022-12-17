@@ -5,7 +5,7 @@ Welcome to the TheKickers wiki!
 Musskriterien:
 * Tor automatisch erfassen und Hochzählen
 * Auf jeder Seite Displayanzeige
-* Resetieren der Anzeige
+* Resetieren der Anzeige auf null
 
 Wunschkriterien:
 * Korrigieren der Toranzeige plus und minus
