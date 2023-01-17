@@ -1,1 +1,3 @@
-Das heraussuchen und bestellen der Hardware (Sensor für Torerfassung) erübrigte sich als schwierig.
+Das heraussuchen und bestellen der Hardware (Sensor für Torerfassung) war Zeitintensiver als gedacht. Der Kompromiss zwischen funktionstüchtigem Sensor, welcher bezahlbar sein soll sowie den Anforerdungen entsprechen muss, macht die Voraussetzung nicht einfach.
+Schlussendlich haben wir mit einem Sensor (E-18-D80NK) einen vermeintlich guten Kompromiss gefunden. Die Realität hat unsere Euphorie relativ schnell wieder gebremst. Der Sensor ist zwar in Betrieb, aber die Schaltdistanz kann auch nach ewigem Justieren nicht eingestellt werden, dass der Sensor etwas sieht.
+Um nicht viel Zeit zu verlieren wird 
