@@ -7,7 +7,11 @@ Das Programm haben wir versucht aufzubauen wie wir es gelernt haben. Zuerst habe
 Als Ausgänge haben wir die zwei MicroBit Display's. 
 
 
-Über While-Schleifen werden die Taster abgefragt. Das war nicht so einfach wie wir uns vorgestellt hatten. Die Schwierigkeit war, mit einem Tastendruck nur um ein Tor hoch zu zählen. Bei einem Tastendruck hat die Anzeige permanent hochgezählt, solange der Taster gedrückt war.
+Über While-Schleifen werden die Taster abgefragt. Das war nicht so einfach wie wir uns vorgestellt hatten. Die Schwierigkeit war, mit einem Tastendruck nur um ein Tor hoch zu zählen. Bei einem Tastendruck hat die Anzeige mit jedem Zyklus hochgezählt, solange der Taster gedrückt war.
 Deshalb haben wir anstatt einer If-, eine While-Schleife verwendet, deren Bedingung es war, dass der Taster nicht schon gedrückt war, welche wir über eine Hilfsvariable "NotBlocked" realisiert haben.
-Ausserdem mussten wir eine Toleranz einbauen, da es sehr Schwierig ist, die Taster A und B genau zur selben Zeit zu drücken. Dazu haben wir nach der Eingabe der Tasten A und B einen Sleep-Timer von 100ms eingebaut.
+
+Ausserdem mussten wir eine Toleranz einbauen, da es sehr Schwierig ist, die Taster A und B genau zur selben Zeit zu drücken. Dazu haben wir nach der Eingabe der Tasten A und B einen Sleep-Timer von 100ms eingebaut, bevor wir den Button AB abgefragt haben. 
+Da es auch nicht gleich hochzählen soll, wenn man die Reset-Buttons nicht ganz genau gleichzeitig loslässt, haben wir nach dieser Abfrage noch einen weiteren Timer von 200ms programmiert. 
+
+
 
